@@ -42,7 +42,7 @@ python -c "from dense import dense_search; print(dense_search('small couch for a
 
 ## Reciprocal rank fusion
 
-`hybrid.py` provides `rrf(rankings, k)` and `hybrid_search(query, k)`. The real hybrid search is pending `bm25.py` from Person 1.
+`hybrid.py` provides `rrf(rankings, k)` and `hybrid_search(query, k)`, using Person 1's `bm25.py`.
 
 ```powershell
 python -c "from hybrid import rrf; assert rrf([[10,20,30],[20,10,40]],3)==[10,20,30]; print(rrf([[10,20,30],[20,10,40]],3))"

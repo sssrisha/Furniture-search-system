@@ -13,7 +13,10 @@
 - [x] Verified `dense_search(query, 10)` returns integer product IDs and printed names for the custom query and first four `data/query.csv` queries.
 - [x] Created `hybrid.py` with `rrf(rankings, k)` and `hybrid_search(query, k)`.
 - [x] `rrf` assertions passed for synthetic rankings.
-- [ ] **Real BM25 integration is pending:** Person 1 has not supplied `bm25.py`; `hybrid_search` imports `bm25_search` inside the function and must be tested once the real module is available. No `bm25.py` was created.
+- [x] Merged `origin/main` with unrelated histories; kept `origin/main`'s `data.py` and combined `.gitignore`.
+- [x] Real `bm25.py` integration is available and remained unchanged.
+- [x] Dense dev evaluation: `NDCG@10=0.6164653768511302`, `Recall@50=0.6224997663070546`, `p95_latency_ms=38.73856501741102`.
+- [x] Hybrid dev evaluation: `NDCG@10=0.6941902186974579`, `Recall@50=0.6964694354346546`, `p95_latency_ms=113.41357500932646`.
 
 1. [x] Create or restore `.gitignore` and `README.md` on `main`.
    - Verification: run `git status --short --branch` and confirm both files are present on `main`, then run `git log -1 --oneline` and confirm the commit exists.
@@ -75,7 +78,7 @@
 
 14. [x] Full-index build and verification completed; no Person 1 BM25 implementation was modified.
 
-15. [ ] Later, implement `hybrid.py` only after the team is ready.
+15. [x] Implemented `hybrid.py` and integrated the real `bm25.py` module.
    - It must expose `hybrid_search(query, k)`.
    - Request the top 100 IDs from `bm25_search(query, 100)` and the top 100 IDs from `dense_search(query, 100)`.
    - For each result list, rank starts at 1 and reciprocal rank fusion score is `1/(60+rank)`.
