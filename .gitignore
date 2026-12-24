@@ -6,5 +6,6 @@ __pycache__/
 .env
 .env.*
 qdrant_storage/
+qdrant_data/
 .cache/
 
